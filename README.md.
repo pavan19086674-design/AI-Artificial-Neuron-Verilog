@@ -1,0 +1,41 @@
+
+# Artificial Neuron Using Verilog
+
+## Project Overview
+This project implements a simplified Artificial Neuron using Verilog HDL.
+
+It demonstrates how an artificial neuron processes binary inputs using weights and a threshold activation function.
+
+## Inputs
+- X1: First binary input
+- X2: Second binary input
+
+## Weights
+- Weight 1 = 2
+- Weight 2 = 3
+- Threshold = 3
+
+## Working
+1. Takes two binary inputs.
+2. Multiplies inputs by their respective weights.
+3. Calculates the weighted sum.
+4. Compares the sum with the threshold.
+5. Produces binary output (0 or 1).
+
+## Tools Used
+- Verilog HDL
+- EDA Playground
+- Icarus Verilog
+- GitHub
+
+## Simulation Results
+
+| X1 | X2 | Output |
+|---|---|---|
+| 0 | 0 | 0 |
+| 0 | 1 | 1 |
+| 1 | 0 | 0 |
+| 1 | 1 | 1 |
+
+## Author
+AI Engineering Student
